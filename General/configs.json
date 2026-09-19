@@ -1,0 +1,21 @@
+{
+    "api": {
+        "key": "SUA_API_KEY",
+        "url": "https://api.mistral.ai/v1/chat/completions",
+        "timeout": 120,
+        "max_tokens": 16000
+    },
+    "modelos": [
+        "ministral-14b-latest",
+        "mistral-large-latest",
+        "mistral-small-latest",
+        "open-mistral-nemo",
+        "ministral-8b-latest"
+    ],
+    "limites": {
+        "max_iteracoes": 10,
+        "max_retries_por_modelo": 3,
+        "contexto_linhas": 5,
+        "recentes_limite_seg": 300
+    }
+}
