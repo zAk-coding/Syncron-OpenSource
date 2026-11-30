@@ -1,6 +1,6 @@
 {
     "api": {
-        "key": "You_Key",
+        "key": "<YOUR_API_KEY>.",
         "url": "https://api.hcompany.ai/v1/chat/completions",
         "timeout": 120,
         "max_tokens": 16000
