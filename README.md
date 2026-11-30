@@ -16,7 +16,7 @@ O projeto usa o Zearch Web — minha própria ferramenta de busca — integrada 
 Instale as dependências:
 
 ```bash
-pip install -r requirements.txt
+pip install -r requeriments.txt
 ```
 
 Depois:
