@@ -9,7 +9,7 @@ O projeto usa o Zearch Web — minha própria ferramenta de busca — integrada 
 ## Requisitos
 
 - Python 3.10+
-- Conta na Mistral - https://console.mistral.ai (grátis) - para rodar o modelo.
+- Conta na Hcompany - https://platform.hcompany.ai/auth/login (grátis) - para rodar o modelo.
 
 ## Como rodar
 
@@ -21,7 +21,7 @@ pip install -r requeriments.txt
 
 Depois:
 
-1. Faça login em https://console.mistral.ai espere ~3 min e copie sua API key.
+1. Faça login em https://platform.hcompany.ai/auth/login espere ~3 min e copie sua API key.
 2. Cole a chave no campo `key` do `General/configs.json`.
 3. Execute:
 
