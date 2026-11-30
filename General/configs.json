@@ -1,16 +1,12 @@
 {
     "api": {
-        "key": "SUA_API_KEY",
-        "url": "https://api.mistral.ai/v1/chat/completions",
+        "key": "CHAVE_KEY",
+        "url": "https://api.hcompany.ai/v1/chat/completions",
         "timeout": 120,
         "max_tokens": 16000
     },
     "modelos": [
-        "ministral-14b-latest",
-        "mistral-large-latest",
-        "mistral-small-latest",
-        "open-mistral-nemo",
-        "ministral-8b-latest"
+        "holo3-1-35b-a3b"
     ],
     "limites": {
         "max_iteracoes": 10,
