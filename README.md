@@ -1,6 +1,6 @@
-# Syncron — Open Source - 
+# Syncron — Open Source 
 
-- version *Alpha* 
+> version *Alpha* 
 
 
 
