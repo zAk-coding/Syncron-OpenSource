@@ -1,10 +1,8 @@
-# Syncron — Open Source 
 
-> version *Alpha* 
-
+# Syncron — `Version Alpha`
 
 
-Agente de IA open source que roda direto no seu PC. Conversa, pesquisa na web, executa comandos, abre apps e toca músicas por linguagem natural. Simples, transparente e 100% seu.
+Agente de IA Open Source que roda direto no seu PC. Conversa, pesquisa na web, executa comandos, abre apps e toca músicas por linguagem natural. Simples, transparente e 100% seu.
 
 ### Zearch Web
 
