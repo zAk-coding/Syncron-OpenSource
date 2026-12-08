@@ -1,4 +1,6 @@
-# Syncron — Open Source
+# Syncron — Open Source - version **Alpha** 
+
+
 
 Agente de IA open source que roda direto no seu PC. Conversa, pesquisa na web, executa comandos, abre apps e toca músicas por linguagem natural. Simples, transparente e 100% seu.
 
