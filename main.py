@@ -746,7 +746,7 @@ modo_classic = classic_mode
 
 
 def main():
-    print(f"{GRAY}Agente iniciado.{RESET}\n")
+    print(f"{GRAY}$yncron - Version Alpha{RESET}\n")
 
     init_permission()
 
